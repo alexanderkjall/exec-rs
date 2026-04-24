@@ -9,7 +9,7 @@ repository = "https://github.com/faradayio/exec-rs"
 version = "0.3.1"
 
 [dependencies]
-errno = "0.2"
+errno = "0.3"
 libc = "0.2.8"
 
 [features]
